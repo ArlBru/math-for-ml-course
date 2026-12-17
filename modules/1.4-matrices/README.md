@@ -10,6 +10,7 @@ A matrix is a machine that moves every vector in space. You can read the whole m
 | Hook | A matrix is a verb, not a table. |
 | Carousel | 9 slides, 4:5, 2k, Modern Glass World, signature teal blazer ([carousel.md](carousel.md)) |
 | Reel | 70 seconds, 7 blocks of 10 seconds ([reel.md](reel.md)) |
+| Explainer video | 3 min 47 s, 1080p, Arli on camera and narrating ([video/](video/README.md)) |
 | Code | [m14_matrices.py](m14_matrices.py) checks every exercise |
 
 ## Learning goals
