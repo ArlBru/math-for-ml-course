@@ -9,6 +9,7 @@ Most arrows get turned by a matrix. A few special ones only stretch, shrink or f
 | Sets up | PCA, spectral methods, stability of training |
 | Hook | Some arrows refuse to turn. |
 | Code | [m15_eigen.py](m15_eigen.py) checks every exercise |
+| Explainer video | [Watch (4 min 20 s)](https://d2ol7oe51mr4n9.cloudfront.net/user_3EolX9F2UAt6xgoU7HbryvfmBGS/8f2b7bdf-64e0-449d-9f06-d7893b731d5a.mp4) |
 
 ## Learning goals
 
@@ -17,6 +18,20 @@ Most arrows get turned by a matrix. A few special ones only stretch, shrink or f
 3. Find the eigenvalues of a 2×2 matrix from det(A − λI) = 0, and explain why that equation links back to det = 0 in Module 1.4.
 4. Read λ: bigger than 1 stretches, between 0 and 1 shrinks, negative flips, and a rotation has no real eigenvectors at all.
 5. Explain why applying a matrix again and again lines every arrow up with the top eigenvector, and why that is the idea behind PCA.
+
+## Definitions
+
+A is a square n×n matrix throughout.
+
+| Term | Definition |
+| --- | --- |
+| Eigenvector | A non-zero vector v such that Av = λv for some scalar λ. |
+| Eigenvalue | The scalar λ in Av = λv. |
+| Eigenpair | An eigenvalue together with one of its eigenvectors, written (λ, v). |
+| Characteristic equation | det(A − λI) = 0. Its roots are exactly the eigenvalues of A. |
+| Eigenspace | For one eigenvalue λ, the set of all its eigenvectors together with the zero vector: the null space of A − λI. |
+
+Any non-zero multiple of an eigenvector is also an eigenvector for the same λ, so eigenvectors are usually reported scaled to length 1.
 
 ## The lesson
 
