@@ -1,0 +1,19 @@
+# Math for ML — by Arli Bru (A(rl)I-math)
+
+The mathematics behind machine learning, one idea at a time: plain-language theory, worked exercises with full solutions, and short Python checks you can run in seconds.
+
+The interactive course page is at [arlbru.github.io/math-for-ml-course](https://arlbru.github.io/math-for-ml-course). New modules are posted on Instagram at **@arliworld**.
+
+## Modules
+
+| Module | Topic | What's inside |
+| --- | --- | --- |
+| [1.4](modules/1.4-matrices/README.md) | Matrices: machines that move space | Lesson, 7 exercises with solutions, NumPy check, explainer video |
+| [1.5](modules/1.5-eigenvectors/README.md) | Eigenvectors: the arrows that never turn | Lesson, 8 exercises with solutions, NumPy check |
+
+## How to use a module
+
+1. Read the lesson.
+2. Try the exercises before opening the solutions.
+3. Run the module's Python file to check the answers yourself.
+4. Teach it back without notes: if you can explain it to a friend, you own it.
