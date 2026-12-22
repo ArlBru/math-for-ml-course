@@ -9,7 +9,7 @@ Four matrices that turn up everywhere in ML: the identity that changes nothing, 
 | Sets up | 1.7 SVD (A = UΣVᵀ), least squares, the Wᵀ in backpropagation |
 | Hook | Do nothing, flip, undo. |
 | Code | [m16_toolkit.py](m16_toolkit.py) checks every exercise |
-| Explainer video | [Watch (4 min 50 s)](https://d2ol7oe51mr4n9.cloudfront.net/user_3EolX9F2UAt6xgoU7HbryvfmBGS/1f104b1c-a165-41e9-9646-8f5964474af4.mp4) |
+| Explainer video | [Watch (4 min 48 s)](https://d2ol7oe51mr4n9.cloudfront.net/user_3EolX9F2UAt6xgoU7HbryvfmBGS/cb0a4832-3335-4a3d-87eb-555a1844e423.mp4) |
 
 ## Learning goals
 
