@@ -10,7 +10,7 @@ The interactive course page is at [arlbru.github.io/math-for-ml-course](https://
 | --- | --- | --- |
 | [1.4](modules/1.4-matrices/README.md) | Matrices: machines that move space | Lesson, 7 exercises with solutions, NumPy check, explainer video |
 | [1.5](modules/1.5-eigenvectors/README.md) | Eigenvectors: the arrows that never turn | Lesson, definitions, 8 exercises with solutions, NumPy check, explainer video |
-| [1.6](modules/1.6-matrix-toolkit/README.md) | The matrix toolkit: do nothing, flip, undo | Lesson, definitions, 8 exercises with solutions, NumPy check |
+| [1.6](modules/1.6-matrix-toolkit/README.md) | The matrix toolkit: do nothing, flip, undo | Lesson, definitions, 8 exercises with solutions, NumPy check, explainer video |
 
 ## How to use a module
 
