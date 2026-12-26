@@ -9,6 +9,7 @@ Every matrix, of any shape, does three simple things in a row: it rotates, stret
 | Sets up | 1.8 linear algebra recap, PCA, low-rank models (recommenders, LoRA), image compression |
 | Hook | Every matrix: rotate, stretch, rotate. |
 | Code | [m17_svd.py](m17_svd.py) checks every exercise |
+| Explainer video | [Watch (4 min 24 s)](https://d2ol7oe51mr4n9.cloudfront.net/user_3EolX9F2UAt6xgoU7HbryvfmBGS/63246f29-7424-4f87-bd0e-5532d543431d.mp4) |
 
 ## Learning goals
 
