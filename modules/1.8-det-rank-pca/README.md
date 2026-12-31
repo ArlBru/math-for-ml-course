@@ -9,7 +9,7 @@ The determinant measures how much a matrix scales area or volume. Rank counts th
 | Sets up | 1.9 linear algebra recap · PCA in practice · multicollinearity · Gaussian models |
 | Hook | How much space does a matrix keep? |
 | Code | [m18_det_rank_pca.py](m18_det_rank_pca.py) checks every exercise |
-| Explainer video | coming soon |
+| Explainer video | [Watch (5 min 12 s)](https://d2ol7oe51mr4n9.cloudfront.net/user_3EolX9F2UAt6xgoU7HbryvfmBGS/8b0fa79a-5d6a-4b7f-ba26-2bd582521bbc.mp4) |
 
 ## Learning goals
 
