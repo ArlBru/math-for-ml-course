@@ -14,6 +14,7 @@ The interactive course page is at [arlbru.github.io/math-for-ml-course](https://
 | [1.7](modules/1.7-svd/README.md) | SVD: every matrix is rotate, stretch, rotate | Lesson, definitions, 8 exercises with solutions, NumPy check, explainer video |
 | [1.8](modules/1.8-det-rank-pca/README.md) | How much space does a matrix keep? Determinants, rank, covariance and PCA | Lesson, definitions, 8 exercises with solutions, NumPy check, explainer video |
 | [1.9](modules/1.9-ax-equals-b/README.md) | Ax = b, the whole story: span, basis, null space, elimination, least squares, eigenbases and PageRank | Lesson, definitions, 8 exercises with solutions, NumPy check, explainer video |
+| [1.10](modules/1.10-recap/README.md) | One matrix, every lens: the linear algebra recap in nine stations | Nine-station summary table, the data / actions / structure map, 8 exercises with solutions, NumPy check, explainer video |
 
 ## How to use a module
 
